@@ -1,0 +1,91 @@
+:root {
+  --screen-background: var(
+    --token-tds-color-white,
+    var(--adaptiveBackground, #ffffff)
+  );
+  --screen-text-primary: #191f28;
+  --screen-text-secondary: rgba(0, 19, 43, 0.58);
+  --surface-light: #f3f4f5;
+  --surface-soft: rgba(0, 23, 51, 0.02);
+  --surface-divider: rgba(0, 27, 55, 0.1);
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-synthesis: none;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: var(--screen-background);
+  color: var(--screen-text-primary);
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  background: var(--screen-background);
+  min-height: 100vh;
+  width: 100%;
+}
+
+.stretchScreen {
+  background: var(--screen-background);
+  color: var(--screen-text-primary);
+  min-height: 100vh;
+}
+
+.motionLottieContainer {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.motionTimerOverlay {
+  align-items: center;
+  backdrop-filter: blur(4px);
+  background: rgba(255, 255, 255, 0.82);
+  border-radius: 999px;
+  color: var(--screen-text-primary);
+  display: flex;
+  font-size: 48px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  height: 76px;
+  justify-content: center;
+  left: 50%;
+  letter-spacing: 0.02em;
+  min-width: 132px;
+  padding: 0 20px;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.clapIconWrapper {
+  animation: clapBounce 900ms ease-in-out infinite;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  transform-origin: center bottom;
+}
+
+@keyframes clapBounce {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  25% {
+    transform: scale(1.08) rotate(-8deg);
+  }
+  50% {
+    transform: scale(1.14) rotate(0deg);
+  }
+  75% {
+    transform: scale(1.08) rotate(8deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
