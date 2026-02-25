@@ -46,7 +46,7 @@ export const IntroPage = () => {
       <div style={{ display: 'flex', justifyContent: 'center' }}>
         <Asset.Image
           frameShape={{ width: 220 }}
-          src="https://static.toss.im/3d/tossmobile-kv-mobile-pay-hero.png"
+          src="https://pub-abe08cee80574d77a405501d7c12503d.r2.dev/thumbnail.png"
           aria-hidden
         />
       </div>
@@ -65,7 +65,6 @@ export const IntroPage = () => {
         }
         descriptionPosition="bottom"
       />
-
       <StepperRow
         left={<StepperRow.NumberIcon number={1} />}
         center={
@@ -81,7 +80,6 @@ export const IntroPage = () => {
         center={<StepperRow.Texts type="A" title="적당한 자극 유지하기" />}
         hideLine
       />
-
       <FixedBottomCTA loading={false} onClick={handleMoveStart}>
         시작하기
       </FixedBottomCTA>
